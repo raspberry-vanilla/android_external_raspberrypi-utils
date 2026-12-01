@@ -6,6 +6,7 @@
 
 cc_library_static {
     name: "libgpiolib",
+    vendor: true,
     srcs: [
         "gpiochip_bcm2712.c",
         "gpiochip_bcm2835.c",
